@@ -19,9 +19,9 @@ Here are some ideas to get you started:
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [296、大雪](https://1900.live/296-da-xue/)
 - [295、小雪](https://1900.live/295-xiao-xue/)
 - [294、立冬](https://1900.live/294-li-dong/)
 - [走大朝台我在想啥？三](https://1900.live/zou-da-zhao-tai-wo-zai-xiang-sha-san/)
 - [走大朝台我在想啥？二](https://1900.live/zou-da-zhao-tai-wo-zai-xiang-sha-er/)
-- [293、霜降](https://1900.live/293-shuang-jiang/)
 <!-- BLOG-POST-LIST:END -->
