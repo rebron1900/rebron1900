@@ -19,9 +19,9 @@ Here are some ideas to get you started:
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [12月读书](https://1900.live/12yue-du-shu/)
 - [AI是所有人的许愿神灯吗？](https://1900.live/aishi-suo-you-ren-de-xu-yuan-shen-deng-ma/)
 - [296、大雪](https://1900.live/296-da-xue/)
 - [295、小雪](https://1900.live/295-xiao-xue/)
 - [294、立冬](https://1900.live/294-li-dong/)
-- [走大朝台我在想啥？三](https://1900.live/zou-da-zhao-tai-wo-zai-xiang-sha-san/)
 <!-- BLOG-POST-LIST:END -->
