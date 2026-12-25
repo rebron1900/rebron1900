@@ -19,7 +19,7 @@ Here are some ideas to get you started:
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
-- [测试](https://1900.live/post-20261223-113023-88c3418d/)
+- [记忆锚点](https://1900.live/post-20261225-144018-f5d217ce/)
 - [297、冬至](https://1900.live/297-dongzhi/)
 - [12月读书](https://1900.live/12yue-du-shu/)
 - [AI是所有人的许愿神灯吗？](https://1900.live/aishi-suo-you-ren-de-xu-yuan-shen-deng-ma/)
